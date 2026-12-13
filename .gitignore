@@ -1,0 +1,7 @@
+# Lo que no se sube: lo compilado, el modelo de voz grande (se descarga al instalar), el registro y la configuración de cada computadora
+build/
+modelos/ggml-large-*.bin
+dicta.log
+config.json
+*.bak*
+.DS_Store

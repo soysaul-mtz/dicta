@@ -1,0 +1,85 @@
+# Vocabulario de Saúl. Una línea por término.
+# Formato:  Término correcto | cómo lo suele oír mal el transcriptor (opcional, separado por comas)
+# Las líneas con «!» al inicio de una variante se reemplazan SIEMPRE, sin preguntar a la IA.
+# Guarda el archivo y listo: se lee en cada dictado.
+
+Claude | cloud, clod, claud
+Claude Code | cloud code, clod code
+Zernio | !cernio, !sernio, !zerneo
+Jorge Serratos | !cerratos, !zerratos
+Grok Bot | !grokbot, !grock bot, !groc bot, !croc bot, !grog bot
+Grok | grock, groc, croc, grog
+prompt | prom, pronto, promt
+prompts | proms
+reel | real, ril, riel
+reels | reales, rils
+Sinergéticos | !sinergeticos
+Club Sinergético
+Synergy Unlimited | !sinergy
+LegendarIA | legendaria
+Higgsfield | hicksfield, higsfield
+Miro
+video | !vídeo
+videos | !vídeos
+fotograma
+ORVI | !orbi
+Víctor Heras | !víctor eras, !victor eras
+Iman Gadzhi | !iman gatsi
+Ramiro Cubria
+Quintana Pali
+Eloísa Wolf
+Diego Cabrera
+David Iriza
+Saúl Pro | saul pro
+Saúl | saul
+@soysaul_mtz
+Superwhisper | super whisper
+Whisper
+MAS | (Mastermind de Jorge Serratos)
+Mastermind
+BGI
+VSL
+CTA
+DM
+OBS
+MCP
+API
+PDF
+HTML
+skill
+CapCut
+Epidemic Sound
+ElevenLabs | eleven labs
+ManyChat | many chat
+Codex
+Visual Studio Code
+GitHub
+Vercel
+Mercado Pago
+Telegram
+WhatsApp
+Instagram
+TikTok
+YouTube
+Notion
+Canva
+Gamma
+Fathom
+Apify
+Zoom
+Google Drive
+Excel
+Premiere
+After Effects
+Photoshop
+DJI
+Cinematic Cut
+Nexo Solutions
+Gashaan
+Isa Salaz
+Gio
+Christian Marquina
+Bernardo Feta
+Diego Hernández
+Martin Armenta
+Hilda Ibarra

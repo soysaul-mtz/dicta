@@ -1,0 +1,14 @@
+{
+  "atajo" : "option+space",
+  "espera_claude_seg" : 9,
+  "idioma" : "es",
+  "mantener_para_hablar" : true,
+  "modelo_claude" : "sonnet",
+  "modelo_vad" : "modelos/ggml-silero-v5.1.2.bin",
+  "modelo_voz" : "modelos/ggml-large-v3-turbo-q5_0.bin",
+  "pausar_reproduccion" : true,
+  "primer_arranque_hecho" : false,
+  "puerto" : 8178,
+  "pulir_con_claude" : true,
+  "sonidos" : true
+}
